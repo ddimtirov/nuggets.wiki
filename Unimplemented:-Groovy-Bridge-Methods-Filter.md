@@ -1,18 +1,19 @@
-h2. Overview
+
+# Overview
 
 In the past, Groovy showed a lot of bridge methods and useless stack frames.
 The filter below was used to dealing with them.
 Currently we don't see these with Groovy 2.4.7, so I removed the code as untestable/not useful in the future.
 
-h2. Code
+# Code
 
-h3.  Exceptions::setupTransformOnRethrowDefaultConfig()
+##  Exceptions::setupTransformOnRethrowDefaultConfig()
 ```java
 .replaceStackTrace(ExceptionTransformerBuilder.FILTER_GROOVY_SYNTHETIC)
 ```
 
 
-h3. ExceptionTransformerBuilder
+## ExceptionTransformerBuilder
 
 ```java
     public static final Function<StackTraceElement[],StackTraceElement[]> FILTER_GROOVY_SYNTHETIC = ExceptionTransformerBuilder::filterGroovySyntheticFrames;
@@ -56,7 +57,7 @@ h3. ExceptionTransformerBuilder
 ```
 
 
-h3. ExceptionsTransformationsSpec
+## ExceptionsTransformationsSpec
 
 ```groovy
     def "the "() {
