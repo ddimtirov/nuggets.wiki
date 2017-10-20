@@ -42,7 +42,7 @@ Once setup, the release procedure is:
 In order for the procedure above to work, the following prerequisites need to be met:
 
 * The `~/.gradle/gradle.properties` needs to define the following
-  ```
+```
 bintrayUsername=...
 bintrayKey=132120398102938abcdefg109381092380192a09809809809c8098b098098e09
 
@@ -50,8 +50,9 @@ ossrhToken=afdsjlkf:lfskjfdlksjfdlksjdflksdjf/kd/jflkdsjflkdsjfj
 ossrhToken.user=afdsjlkf
 ossrhToken.pass=lfskjfdlksjfdlksjdflksdjf/kd/jflkdsjflkdsjfj
 ```
+
 * You need to have set up a default PGP key in Git (consider using subkeys)
-  ```
+```
 $ gpg --gen-key
 gpg (GnuPG) 1.4.20; Copyright (C) 2015 Free Software Foundation, Inc.
 ...
