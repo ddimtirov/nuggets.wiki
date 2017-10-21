@@ -66,6 +66,7 @@ gpg: key 0x6DAEB65E20F45EED marked as ultimately trusted
 
 $ git config --global user.signingkey 0x6DAEB65E20F45EED
 ```
+
 * Your key needs to be imported in Github
   * gpg --armor --export 0x6DAEB65E20F45EED
   * Go to https://github.com/settings/keys and paste the output
